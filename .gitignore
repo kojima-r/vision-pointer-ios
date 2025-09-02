@@ -1,0 +1,88 @@
+# Xcode
+#
+DerivedData/
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+*.xcscmblueprint*
+
+# IDE specific
+.idea/
+*.workspace
+*.xcworkspace
+*.xcuserdatad/
+*.xcuserevents/
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid checking in source code from Swift Package Manager dependencies.
+# Packages/
+# Package.pins
+# Package.resolved
+# *.xcodeproj/project.xcworkspace/xcuserdata/
+# .swiftpm/xcode/xcuserdata/
+
+# CocoaPods
+#
+Pods/
+Podfile.lock
+Podfile.local.yaml
+*.xcworkspace
+
+# Carthage
+#
+Carthage/Build/
+Carthage/Checkouts/
+
+# Accio dependency manager
+#
+.Accio/
+
+# fastlane
+#
+# It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
+# screenshots whenever they are needed.
+# Store the screenshots in the git repo if you do not have fastlane set up yet.
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/**/*.log
+fastlane/test_output/**/*.xml
+fastlane/test_output/**/*.html
+
+# Code Injection by AppCode
+#
+.idea/
+
+# SwiftPM
+.build/
+
+# Other
+#
+*.DS_Store
+*.dSYM.zip
+*.dSYM
+
+# Binaries
+*.app
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Generated files
+*.hmap
+
+# Provisioning profile
+*.mobileprovision
+*.provisionprofile
